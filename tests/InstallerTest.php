@@ -45,8 +45,8 @@ final class InstallerTest extends TestCase
 
     public function testRequirementsReportVersionsAndMissingExtensions(): void
     {
-        $versions = ['openswoole' => '26.2.0', 'redis' => '6.1.0', 'pdo_mysql' => false];
-        $requirements = new Requirements('8.5.12', static fn(string $e): string|false => $versions[$e] ?? false, static fn(string $e): bool => $e !== 'pdo_mysql');
+        $versions = ['openswoole' => '26.2.0', 'redis' => '6.1.0', 'pdo_sqlite' => false];
+        $requirements = new Requirements('8.5.12', static fn(string $e): string|false => $versions[$e] ?? false, static fn(string $e): bool => $e !== 'pdo_sqlite');
 
         $check = $requirements->check();
         self::assertSame([true, true, false, false], array_column($check, 'ok'));

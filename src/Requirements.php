@@ -41,7 +41,7 @@ final class Requirements
             ['name' => 'PHP', 'required' => '>= ' . self::PHP, 'found' => $this->phpVersion, 'ok' => version_compare($this->phpVersion, self::PHP, '>=')],
             $this->extension('openswoole', 'ext-openswoole', self::OPENSWOOLE),
             $this->extension('redis', 'ext-redis (phpredis)', self::REDIS),
-            $this->extension('pdo_mysql', 'ext-pdo_mysql', null),
+            $this->extension('pdo_sqlite', 'ext-pdo_sqlite', null),
         ];
     }
 

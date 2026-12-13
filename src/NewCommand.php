@@ -131,7 +131,7 @@ final class NewCommand extends Command
             'Next steps:',
             '',
             "  cd {$name}",
-            '  # set the database and Redis credentials in .env',
+            '  # SQLite is local; configure Redis in .env if needed',
             '  php omnitrix migrate',
             '  php omnitrix serve',
             '',

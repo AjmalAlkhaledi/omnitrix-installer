@@ -8,7 +8,7 @@ omnitrix new my-api
 ```
 
 `omnitrix new` checks that the PHP running it has what Omnitrix needs (PHP 8.3+,
-ext-openswoole 26.2+, ext-redis 6.3+, ext-pdo_mysql), then runs
+ext-openswoole 26.2+, ext-redis 6.3+, ext-pdo_sqlite), then runs
 `composer create-project omnitrix/omnitrix my-api` and prints the next steps. Installing PHP and
 the extensions is up to you; the installer only reports what is missing.
 
